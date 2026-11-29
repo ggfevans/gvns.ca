@@ -1,54 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T11:17:00.215Z",
+  "lastUpdated": "2026-11-29T11:25:32.860Z",
   "contributions": {
-    "total": 10279,
+    "total": 10285,
     "commits": 3625,
     "pullRequests": 1930,
     "pullRequestReviews": 14,
     "issues": 2248,
-    "restricted": 2372
+    "restricted": 2378
   },
   "calendar": {
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 5,
-            "level": 1
-          },
-          {
-            "date": "2025-11-24",
-            "count": 5,
-            "level": 1
-          },
-          {
-            "date": "2025-11-25",
-            "count": 3,
-            "level": 1
-          },
-          {
-            "date": "2025-11-26",
-            "count": 8,
-            "level": 1
-          },
-          {
-            "date": "2025-11-27",
-            "count": 28,
-            "level": 1
-          },
-          {
-            "date": "2025-11-28",
-            "count": 33,
-            "level": 1
-          },
-          {
-            "date": "2025-11-29",
-            "count": 14,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -1935,7 +1896,7 @@
           },
           {
             "date": "2026-11-03",
-            "count": 5,
+            "count": 3,
             "level": 1
           },
           {
@@ -2072,17 +2033,26 @@
           },
           {
             "date": "2026-11-28",
-            "count": 0,
-            "level": 0
+            "count": 3,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 5,
+            "level": 1
           }
         ]
       }
     ]
   },
   "streak": {
-    "current": 4,
-    "longest": 118,
-    "today": false
+    "current": 6,
+    "longest": 111,
+    "today": true
   },
   "recentActivity": [
     {
@@ -2199,8 +2169,8 @@
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 40,
-    "contributionsThisMonth": 180,
+    "contributionsThisWeek": 48,
+    "contributionsThisMonth": 184,
     "repositoriesThisWeek": 0
   },
   "repositories": [
