@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T20:20:05Z",
+  "lastUpdated": "2026-12-03T01:30:57Z",
   "currentlyReading": [
     {
       "title": "Twilight",
@@ -35,6 +35,12 @@
     }
   ],
   "wantToRead": [
+    {
+      "title": "Hunter: The Strange and Savage Life of Hunter S. Thompson",
+      "author": "E. Jean Carroll",
+      "coverUrl": "https://assets.hardcover.app/edition/32257640/1d5e4411-46e0-4c08-8bac-fe048d37f473.png",
+      "hardcoverUrl": "https://hardcover.app/books/hunter-the-strange-and-savage-life-of-hunter-s-thompson"
+    },
     {
       "title": "The Penguin Atlas of Medieval History",
       "author": "Colin McEvedy",
@@ -298,12 +304,6 @@
       "author": "Marvin Kaye",
       "coverUrl": "https://assets.hardcover.app/edition/2407402/6698854-L.jpg",
       "hardcoverUrl": "https://hardcover.app/books/the-penguin-book-of-witches-warlocks"
-    },
-    {
-      "title": "Catastrophe Practice",
-      "author": "Nicholas Mosley",
-      "coverUrl": "https://assets.hardcover.app/edition/31236482/d211f1a0eddda648217c9791006606ffad04b588.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/catastrophe-practice"
     }
   ]
 }
