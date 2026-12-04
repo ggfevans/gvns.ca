@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T01:30:57Z",
+  "lastUpdated": "2026-12-04T03:51:22Z",
   "currentlyReading": [
     {
       "title": "Twilight",
@@ -35,6 +35,12 @@
     }
   ],
   "wantToRead": [
+    {
+      "title": "Shikasta Re: Colonized Planet 5",
+      "author": "Doris Lessing",
+      "coverUrl": "https://assets.hardcover.app/edition/22807249/ac429b86576a4f7645f585ff9f8f1eaae006b27d.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/shikasta-re-colonized-planet-5-1979"
+    },
     {
       "title": "Hunter: The Strange and Savage Life of Hunter S. Thompson",
       "author": "E. Jean Carroll",
@@ -298,12 +304,6 @@
       "author": "Noam Chomsky",
       "coverUrl": "https://assets.hardcover.app/editions/30566570/43654612-07c9-4ef7-a878-6ab57ba17aa1.jpg",
       "hardcoverUrl": "https://hardcover.app/books/on-anarchism"
-    },
-    {
-      "title": "The Penguin Book of Witches & Warlocks: Tales of Black Magic, Old & New",
-      "author": "Marvin Kaye",
-      "coverUrl": "https://assets.hardcover.app/edition/2407402/6698854-L.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/the-penguin-book-of-witches-warlocks"
     }
   ]
 }
