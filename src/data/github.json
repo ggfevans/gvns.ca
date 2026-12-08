@@ -1,132 +1,15 @@
 {
-  "lastUpdated": "2026-11-17T11:26:06.146Z",
+  "lastUpdated": "2026-12-08T13:53:50.317Z",
   "contributions": {
-    "total": 10253,
-    "commits": 3625,
-    "pullRequests": 1929,
+    "total": 10074,
+    "commits": 3391,
+    "pullRequests": 1927,
     "pullRequestReviews": 14,
-    "issues": 2248,
-    "restricted": 2347
+    "issues": 2246,
+    "restricted": 2407
   },
   "calendar": {
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-16",
-            "count": 1,
-            "level": 1
-          },
-          {
-            "date": "2025-11-17",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-11-18",
-            "count": 3,
-            "level": 1
-          },
-          {
-            "date": "2025-11-19",
-            "count": 3,
-            "level": 1
-          },
-          {
-            "date": "2025-11-20",
-            "count": 1,
-            "level": 1
-          },
-          {
-            "date": "2025-11-21",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-11-22",
-            "count": 3,
-            "level": 1
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 5,
-            "level": 1
-          },
-          {
-            "date": "2025-11-24",
-            "count": 5,
-            "level": 1
-          },
-          {
-            "date": "2025-11-25",
-            "count": 3,
-            "level": 1
-          },
-          {
-            "date": "2025-11-26",
-            "count": 8,
-            "level": 1
-          },
-          {
-            "date": "2025-11-27",
-            "count": 28,
-            "level": 1
-          },
-          {
-            "date": "2025-11-28",
-            "count": 33,
-            "level": 1
-          },
-          {
-            "date": "2025-11-29",
-            "count": 14,
-            "level": 1
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 45,
-            "level": 1
-          },
-          {
-            "date": "2025-12-01",
-            "count": 38,
-            "level": 1
-          },
-          {
-            "date": "2025-12-02",
-            "count": 51,
-            "level": 1
-          },
-          {
-            "date": "2025-12-03",
-            "count": 31,
-            "level": 1
-          },
-          {
-            "date": "2025-12-04",
-            "count": 18,
-            "level": 1
-          },
-          {
-            "date": "2025-12-05",
-            "count": 27,
-            "level": 1
-          },
-          {
-            "date": "2025-12-06",
-            "count": 8,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -1974,7 +1857,7 @@
           },
           {
             "date": "2026-11-03",
-            "count": 5,
+            "count": 3,
             "level": 1
           },
           {
@@ -2052,17 +1935,134 @@
           },
           {
             "date": "2026-11-17",
+            "count": 1,
+            "level": 1
+          },
+          {
+            "date": "2026-11-18",
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-11-19",
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2026-11-20",
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2026-11-21",
+            "count": 0,
+            "level": 0
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-22",
+            "count": 1,
+            "level": 1
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2026-11-24",
+            "count": 10,
+            "level": 1
+          },
+          {
+            "date": "2026-11-25",
+            "count": 10,
+            "level": 1
+          },
+          {
+            "date": "2026-11-26",
+            "count": 18,
+            "level": 1
+          },
+          {
+            "date": "2026-11-27",
+            "count": 5,
+            "level": 1
+          },
+          {
+            "date": "2026-11-28",
+            "count": 3,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 9,
+            "level": 1
+          },
+          {
+            "date": "2026-11-30",
+            "count": 16,
+            "level": 1
+          },
+          {
+            "date": "2026-12-01",
+            "count": 22,
+            "level": 1
+          },
+          {
+            "date": "2026-12-02",
+            "count": 13,
+            "level": 1
+          },
+          {
+            "date": "2026-12-03",
+            "count": 5,
+            "level": 1
+          },
+          {
+            "date": "2026-12-04",
+            "count": 17,
+            "level": 1
+          },
+          {
+            "date": "2026-12-05",
+            "count": 6,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 5,
+            "level": 1
+          },
+          {
+            "date": "2026-12-07",
+            "count": 8,
+            "level": 1
+          },
+          {
+            "date": "2026-12-08",
+            "count": 3,
+            "level": 1
           }
         ]
       }
     ]
   },
   "streak": {
-    "current": 3,
-    "longest": 125,
-    "today": false
+    "current": 15,
+    "longest": 104,
+    "today": true
   },
   "recentActivity": [
     {
@@ -2086,123 +2086,13 @@
       "meta": {
         "state": "CLOSED"
       }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "PDF Exports use black text on dark rack images making the labels unreadable",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3542",
-      "date": "2026-11-08T01:44:55Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "Plain .yaml save can write a file that load rejects as \"Layout file too large\"",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3553",
-      "date": "2026-11-08T01:44:20Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "feature: restore easy access to help and about",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3606",
-      "date": "2026-11-08T00:37:46Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "CommandSystemConfig 1.2 migration reruns on every load and resets highlight styles",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/25",
-      "date": "2026-11-05T06:12:07Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "MissionLibrary",
-      "repoUrl": "https://github.com/lzh-mb-mod/MissionLibrary",
-      "title": "Hotkey config: Reset can't be cancelled",
-      "url": "https://github.com/lzh-mb-mod/MissionLibrary/issues/3",
-      "date": "2026-11-05T06:11:39Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "Command mode stays on when 'Command the battle' doesn't start a battle",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/24",
-      "date": "2026-11-05T06:11:38Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "Queued Face Direction order throws every tick and blocks the formation's queue",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/22",
-      "date": "2026-11-05T06:11:37Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "Code review: smaller findings in v5.5.1 (not re-verified)",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/26",
-      "date": "2026-11-05T06:11:23Z",
-      "meta": {
-        "state": "OPEN"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "Patch_OrderTroopPlacer reuses a previous mission's placer and order-position entities if teardown is skipped",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/23",
-      "date": "2026-11-05T06:11:21Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "RTSCamera",
-      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
-      "title": "[beta v1.5.6 Crash] NullReferenceException in Patch_GauntletOrderUIHandler.ApplyCommandQueueChange (get_ActiveTargetState not found)",
-      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/21",
-      "date": "2026-11-05T02:09:24Z",
-      "meta": {
-        "state": "CLOSED"
-      }
     }
   ],
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 28,
-    "contributionsThisMonth": 222,
+    "contributionsThisWeek": 79,
+    "contributionsThisMonth": 184,
     "repositoriesThisWeek": 0
   },
   "repositories": [
@@ -2213,6 +2103,14 @@
       "languageColor": "#ff5a03",
       "stars": 0,
       "url": "https://github.com/ggfevans/gvns.ca"
+    },
+    {
+      "name": "Services-Directory-Toolkit",
+      "description": "Chrome extension with diagnostic and query tools for ArcGIS Server REST Services Directory pages",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/Services-Directory-Toolkit"
     },
     {
       "name": "oryx-overlay",
@@ -2237,14 +2135,6 @@
       "languageColor": "#89e051",
       "stars": 0,
       "url": "https://github.com/ggfevans/tree-sitter-hujson"
-    },
-    {
-      "name": "Services-Directory-Toolkit",
-      "description": "Chrome extension with diagnostic and query tools for ArcGIS Server REST Services Directory pages",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/Services-Directory-Toolkit"
     },
     {
       "name": "endorse",
