@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T16:58:09.654Z",
+  "lastUpdated": "2026-12-14T18:24:14.520Z",
   "contributions": {
-    "total": 10118,
-    "commits": 3392,
-    "pullRequests": 1928,
+    "total": 9981,
+    "commits": 3269,
+    "pullRequests": 1930,
     "pullRequestReviews": 14,
-    "issues": 2246,
-    "restricted": 2449
+    "issues": 2245,
+    "restricted": 2435
   },
   "calendar": {
     "weeks": [
@@ -2042,7 +2042,12 @@
         "days": [
           {
             "date": "2026-12-13",
-            "count": 9,
+            "count": 15,
+            "level": 1
+          },
+          {
+            "date": "2026-12-14",
+            "count": 4,
             "level": 1
           }
         ]
@@ -2050,19 +2055,39 @@
     ]
   },
   "streak": {
-    "current": 20,
+    "current": 21,
     "longest": 97,
     "today": true
   },
-  "recentActivity": [],
+  "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "tree-sitter-hujson",
+      "repoUrl": "https://github.com/ggfevans/tree-sitter-hujson",
+      "title": "Quarterly upstream sync check (tree-sitter-json)",
+      "url": "https://github.com/ggfevans/tree-sitter-hujson/issues/88",
+      "date": "2026-12-14T00:12:19Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    }
+  ],
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 60,
-    "contributionsThisMonth": 224,
-    "repositoriesThisWeek": 0
+    "contributionsThisWeek": 65,
+    "contributionsThisMonth": 234,
+    "repositoriesThisWeek": 1
   },
   "repositories": [
+    {
+      "name": "tree-sitter-hujson",
+      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/tree-sitter-hujson"
+    },
     {
       "name": "gvns.ca",
       "description": "",
@@ -2094,14 +2119,6 @@
       "languageColor": "#89e051",
       "stars": 1,
       "url": "https://github.com/ggfevans/rainforest-EAGLE-commands"
-    },
-    {
-      "name": "tree-sitter-hujson",
-      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/tree-sitter-hujson"
     },
     {
       "name": "endorse",
