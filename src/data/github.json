@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-14T18:24:14.520Z",
+  "lastUpdated": "2026-12-15T22:33:32.875Z",
   "contributions": {
-    "total": 9981,
-    "commits": 3269,
-    "pullRequests": 1930,
+    "total": 9989,
+    "commits": 3270,
+    "pullRequests": 1931,
     "pullRequestReviews": 14,
     "issues": 2245,
-    "restricted": 2435
+    "restricted": 2441
   },
   "calendar": {
     "weeks": [
@@ -2047,7 +2047,12 @@
           },
           {
             "date": "2026-12-14",
-            "count": 4,
+            "count": 9,
+            "level": 1
+          },
+          {
+            "date": "2026-12-15",
+            "count": 3,
             "level": 1
           }
         ]
@@ -2055,7 +2060,7 @@
     ]
   },
   "streak": {
-    "current": 21,
+    "current": 22,
     "longest": 97,
     "today": true
   },
@@ -2076,18 +2081,10 @@
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
     "contributionsThisWeek": 65,
-    "contributionsThisMonth": 234,
+    "contributionsThisMonth": 231,
     "repositoriesThisWeek": 1
   },
   "repositories": [
-    {
-      "name": "tree-sitter-hujson",
-      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/tree-sitter-hujson"
-    },
     {
       "name": "gvns.ca",
       "description": "",
@@ -2095,6 +2092,22 @@
       "languageColor": "#ff5a03",
       "stars": 0,
       "url": "https://github.com/ggfevans/gvns.ca"
+    },
+    {
+      "name": "zed-hujson",
+      "description": "HuJSON language grammar for Zed",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 3,
+      "url": "https://github.com/ggfevans/zed-hujson"
+    },
+    {
+      "name": "tree-sitter-hujson",
+      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/tree-sitter-hujson"
     },
     {
       "name": "Services-Directory-Toolkit",
@@ -2159,14 +2172,6 @@
       "languageColor": "#3572A5",
       "stars": 0,
       "url": "https://github.com/ggfevans/insta-unfollow"
-    },
-    {
-      "name": "zed-hujson",
-      "description": "HuJSON language grammar for Zed",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 3,
-      "url": "https://github.com/ggfevans/zed-hujson"
     },
     {
       "name": "qmd-swiftbar",
