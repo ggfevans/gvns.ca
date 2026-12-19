@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-18T09:05:36.511Z",
+  "lastUpdated": "2026-12-19T08:51:44.123Z",
   "contributions": {
-    "total": 10000,
-    "commits": 3270,
-    "pullRequests": 1931,
-    "pullRequestReviews": 14,
+    "total": 10005,
+    "commits": 3271,
+    "pullRequests": 1932,
+    "pullRequestReviews": 15,
     "issues": 2245,
-    "restricted": 2452
+    "restricted": 2454
   },
   "calendar": {
     "weeks": [
@@ -2067,19 +2067,57 @@
           },
           {
             "date": "2026-12-18",
-            "count": 0,
-            "level": 0
+            "count": 4,
+            "level": 1
+          },
+          {
+            "date": "2026-12-19",
+            "count": 1,
+            "level": 1
           }
         ]
       }
     ]
   },
   "streak": {
-    "current": 1,
+    "current": 3,
     "longest": 97,
-    "today": false
+    "today": true
   },
   "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "chore(lxc): make the in-repo community-scripts copies a verified mirror of upstream",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3382",
+      "date": "2026-12-19T06:03:39Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix(lxc): upstream community-scripts install never writes storage-mode config.js",
+      "url": "https://github.com/RackulaLives/Rackula/issues/2060",
+      "date": "2026-12-19T06:03:39Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "Front image is not displayed when a device is mounted rear-facing",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3563",
+      "date": "2026-12-19T04:55:48Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
     {
       "type": "issue",
       "repo": "tree-sitter-hujson",
@@ -2095,19 +2133,11 @@
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 57,
-    "contributionsThisMonth": 224,
-    "repositoriesThisWeek": 1
+    "contributionsThisWeek": 52,
+    "contributionsThisMonth": 229,
+    "repositoriesThisWeek": 2
   },
   "repositories": [
-    {
-      "name": "tree-sitter-hujson",
-      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/tree-sitter-hujson"
-    },
     {
       "name": "gvns.ca",
       "description": "",
@@ -2115,6 +2145,14 @@
       "languageColor": "#ff5a03",
       "stars": 0,
       "url": "https://github.com/ggfevans/gvns.ca"
+    },
+    {
+      "name": "tree-sitter-hujson",
+      "description": "A tree-sitter grammar for HuJSON (Human JSON)",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/tree-sitter-hujson"
     },
     {
       "name": "zed-hujson",
