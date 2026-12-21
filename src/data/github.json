@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-20T08:57:40.930Z",
+  "lastUpdated": "2026-12-21T10:00:27.305Z",
   "contributions": {
-    "total": 10010,
-    "commits": 3272,
-    "pullRequests": 1934,
-    "pullRequestReviews": 15,
-    "issues": 2246,
-    "restricted": 2455
+    "total": 9605,
+    "commits": 3044,
+    "pullRequests": 1898,
+    "pullRequestReviews": 14,
+    "issues": 2136,
+    "restricted": 2436
   },
   "calendar": {
     "weeks": [
@@ -2042,6 +2042,11 @@
         "days": [
           {
             "date": "2026-12-20",
+            "count": 24,
+            "level": 1
+          },
+          {
+            "date": "2026-12-21",
             "count": 0,
             "level": 0
           }
@@ -2050,11 +2055,143 @@
     ]
   },
   "streak": {
-    "current": 3,
+    "current": 4,
     "longest": 92,
     "today": false
   },
   "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "Full E2E test suite failing",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3705",
+      "date": "2026-12-21T06:26:52Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: persist removed-type face marks so slug reuse survives a reload",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3747",
+      "date": "2026-12-21T06:22:49Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: separate front and rear bay grids for containers",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3746",
+      "date": "2026-12-21T06:22:43Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: let a device span several adjacent bays in a container",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3745",
+      "date": "2026-12-21T06:22:42Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: multi-select devices with Ctrl/Cmd+click, move and delete as a unit",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3735",
+      "date": "2026-12-21T06:06:09Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: built-in blade servers don't fit the built-in blade chassis",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3742",
+      "date": "2026-12-21T05:52:10Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: define slots in the custom device form for custom chassis and containers",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3739",
+      "date": "2026-12-21T05:45:00Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: OIDC callback fails with 503 when session cookies exceed the nginx header buffer",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3737",
+      "date": "2026-12-21T05:43:16Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: touch multi-select for devices (mobile follow-up to #3735)",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3736",
+      "date": "2026-12-21T05:42:57Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "CI Alert: Release pipeline failed for v26.12.1",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3733",
+      "date": "2026-12-21T05:37:00Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: nginx does not inject the API write token for POST, so snapshot uploads get 401",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3583",
+      "date": "2026-12-21T02:44:03Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "Add missing brand icons: Juniper, Eaton, Vertiv, KWS",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3045",
+      "date": "2026-12-21T02:34:24Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
     {
       "type": "issue",
       "repo": "Rackula",
@@ -2114,9 +2251,9 @@
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 48,
-    "contributionsThisMonth": 234,
-    "repositoriesThisWeek": 2
+    "contributionsThisWeek": 57,
+    "contributionsThisMonth": 258,
+    "repositoriesThisWeek": 1
   },
   "repositories": [
     {
