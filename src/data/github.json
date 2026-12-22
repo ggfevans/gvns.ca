@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-21T10:00:27.305Z",
+  "lastUpdated": "2026-12-22T09:47:23.451Z",
   "contributions": {
-    "total": 9605,
-    "commits": 3044,
-    "pullRequests": 1898,
+    "total": 9612,
+    "commits": 3049,
+    "pullRequests": 1901,
     "pullRequestReviews": 14,
     "issues": 2136,
     "restricted": 2436
@@ -200,7 +200,7 @@
           },
           {
             "date": "2026-01-24",
-            "count": 27,
+            "count": 28,
             "level": 1
           }
         ]
@@ -214,7 +214,7 @@
           },
           {
             "date": "2026-01-26",
-            "count": 78,
+            "count": 77,
             "level": 2
           },
           {
@@ -248,12 +248,12 @@
         "days": [
           {
             "date": "2026-02-01",
-            "count": 40,
+            "count": 41,
             "level": 1
           },
           {
             "date": "2026-02-02",
-            "count": 56,
+            "count": 55,
             "level": 2
           },
           {
@@ -824,7 +824,7 @@
           },
           {
             "date": "2026-05-16",
-            "count": 59,
+            "count": 60,
             "level": 2
           }
         ]
@@ -833,7 +833,7 @@
         "days": [
           {
             "date": "2026-05-17",
-            "count": 71,
+            "count": 70,
             "level": 2
           },
           {
@@ -921,12 +921,12 @@
           },
           {
             "date": "2026-06-02",
-            "count": 23,
+            "count": 24,
             "level": 1
           },
           {
             "date": "2026-06-03",
-            "count": 68,
+            "count": 67,
             "level": 2
           },
           {
@@ -1589,7 +1589,7 @@
           },
           {
             "date": "2026-09-30",
-            "count": 68,
+            "count": 67,
             "level": 2
           },
           {
@@ -1784,7 +1784,7 @@
           },
           {
             "date": "2026-11-04",
-            "count": 12,
+            "count": 11,
             "level": 1
           },
           {
@@ -2047,19 +2047,35 @@
           },
           {
             "date": "2026-12-21",
-            "count": 0,
-            "level": 0
+            "count": 6,
+            "level": 1
+          },
+          {
+            "date": "2026-12-22",
+            "count": 3,
+            "level": 1
           }
         ]
       }
     ]
   },
   "streak": {
-    "current": 4,
+    "current": 6,
     "longest": 92,
-    "today": false
+    "today": true
   },
   "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "RTSCamera",
+      "repoUrl": "https://github.com/lzh-mb-mod/RTSCamera",
+      "title": "Code review: smaller findings in v5.5.1 (not re-verified)",
+      "url": "https://github.com/lzh-mb-mod/RTSCamera/issues/26",
+      "date": "2026-12-22T02:00:28Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
     {
       "type": "issue",
       "repo": "Rackula",
@@ -2252,17 +2268,17 @@
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
     "contributionsThisWeek": 57,
-    "contributionsThisMonth": 258,
-    "repositoriesThisWeek": 1
+    "contributionsThisMonth": 267,
+    "repositoriesThisWeek": 2
   },
   "repositories": [
     {
-      "name": "gvns.ca",
-      "description": "",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/gvns.ca"
+      "name": "zed-hujson",
+      "description": "HuJSON language grammar for Zed",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 3,
+      "url": "https://github.com/ggfevans/zed-hujson"
     },
     {
       "name": "tree-sitter-hujson",
@@ -2273,12 +2289,20 @@
       "url": "https://github.com/ggfevans/tree-sitter-hujson"
     },
     {
-      "name": "zed-hujson",
-      "description": "HuJSON language grammar for Zed",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 3,
-      "url": "https://github.com/ggfevans/zed-hujson"
+      "name": "moonlander-layout",
+      "description": "Moonlander layout (Oryx Jz7d9) built with oryx-overlay",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/moonlander-layout"
+    },
+    {
+      "name": "gvns.ca",
+      "description": "",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/gvns.ca"
     },
     {
       "name": "Services-Directory-Toolkit",
@@ -2301,7 +2325,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 1,
+      "stars": 2,
       "url": "https://github.com/ggfevans/rainforest-EAGLE-commands"
     },
     {
@@ -2343,14 +2367,6 @@
       "languageColor": "#3572A5",
       "stars": 0,
       "url": "https://github.com/ggfevans/insta-unfollow"
-    },
-    {
-      "name": "qmd-swiftbar",
-      "description": "qmd state in your macOS menubar",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/qmd-swiftbar"
     }
   ]
 }
