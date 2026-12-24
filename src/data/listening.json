@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T09:30:55Z",
+  "lastUpdated": "2026-12-24T09:47:27Z",
   "recentListens": [
     {
       "track": "Grace, Too",
@@ -124,7 +124,7 @@
   ],
   "recentListensStatus": "ok",
   "topArtists": [],
-  "topArtistsStatus": "error",
+  "topArtistsStatus": "no_data",
   "topTracks": [],
   "topTracksStatus": "no_data",
   "topAlbums": [],
