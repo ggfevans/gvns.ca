@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-23T09:29:54.477Z",
+  "lastUpdated": "2026-12-24T09:46:35.322Z",
   "contributions": {
-    "total": 9612,
-    "commits": 3049,
+    "total": 9616,
+    "commits": 3052,
     "pullRequests": 1901,
     "pullRequestReviews": 14,
-    "issues": 2136,
+    "issues": 2137,
     "restricted": 2436
   },
   "calendar": {
@@ -2057,6 +2057,11 @@
           },
           {
             "date": "2026-12-23",
+            "count": 4,
+            "level": 1
+          },
+          {
+            "date": "2026-12-24",
             "count": 0,
             "level": 0
           }
@@ -2065,11 +2070,44 @@
     ]
   },
   "streak": {
-    "current": 6,
+    "current": 7,
     "longest": 92,
     "today": false
   },
   "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: verb bar and toasts can cover fixed canvas controls",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3608",
+      "date": "2026-12-24T01:00:55Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "Custom Device glitches the Name",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3731",
+      "date": "2026-12-24T00:33:39Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: reserve a non-bay band on a container's face (e.g. front power supplies)",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3759",
+      "date": "2026-12-24T00:12:25Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
     {
       "type": "issue",
       "repo": "RTSCamera",
@@ -2223,76 +2261,16 @@
       "meta": {
         "state": "OPEN"
       }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "chore(lxc): make the in-repo community-scripts copies a verified mirror of upstream",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3382",
-      "date": "2026-12-19T06:03:39Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "fix(lxc): upstream community-scripts install never writes storage-mode config.js",
-      "url": "https://github.com/RackulaLives/Rackula/issues/2060",
-      "date": "2026-12-19T06:03:39Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "Front image is not displayed when a device is mounted rear-facing",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3563",
-      "date": "2026-12-19T04:55:48Z",
-      "meta": {
-        "state": "CLOSED"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "tree-sitter-hujson",
-      "repoUrl": "https://github.com/ggfevans/tree-sitter-hujson",
-      "title": "Quarterly upstream sync check (tree-sitter-json)",
-      "url": "https://github.com/ggfevans/tree-sitter-hujson/issues/88",
-      "date": "2026-12-14T00:12:19Z",
-      "meta": {
-        "state": "CLOSED"
-      }
     }
   ],
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 44,
-    "contributionsThisMonth": 266,
+    "contributionsThisWeek": 48,
+    "contributionsThisMonth": 270,
     "repositoriesThisWeek": 2
   },
   "repositories": [
-    {
-      "name": "gvns.ca",
-      "description": "",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/gvns.ca"
-    },
-    {
-      "name": "moonlander-layout",
-      "description": "Moonlander layout (Oryx Jz7d9) built with oryx-overlay",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/moonlander-layout"
-    },
     {
       "name": "zed-hujson",
       "description": "HuJSON language grammar for Zed",
@@ -2308,6 +2286,22 @@
       "languageColor": "#89e051",
       "stars": 0,
       "url": "https://github.com/ggfevans/tree-sitter-hujson"
+    },
+    {
+      "name": "gvns.ca",
+      "description": "",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/gvns.ca"
+    },
+    {
+      "name": "moonlander-layout",
+      "description": "Moonlander layout (Oryx Jz7d9) built with oryx-overlay",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/moonlander-layout"
     },
     {
       "name": "Services-Directory-Toolkit",
