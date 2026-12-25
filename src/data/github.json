@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24T09:46:35.322Z",
+  "lastUpdated": "2026-12-25T09:49:32.737Z",
   "contributions": {
-    "total": 9616,
-    "commits": 3052,
+    "total": 9619,
+    "commits": 3054,
     "pullRequests": 1901,
     "pullRequestReviews": 14,
-    "issues": 2137,
+    "issues": 2138,
     "restricted": 2436
   },
   "calendar": {
@@ -2062,6 +2062,11 @@
           },
           {
             "date": "2026-12-24",
+            "count": 3,
+            "level": 1
+          },
+          {
+            "date": "2026-12-25",
             "count": 0,
             "level": 0
           }
@@ -2070,11 +2075,44 @@
     ]
   },
   "streak": {
-    "current": 7,
+    "current": 8,
     "longest": 92,
     "today": false
   },
   "recentActivity": [
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "feat: multi-select devices with Ctrl/Cmd+click, move and delete as a unit",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3735",
+      "date": "2026-12-25T00:49:39Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "Store server-mode images by content hash and commit them with the layout",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3765",
+      "date": "2026-12-25T00:49:13Z",
+      "meta": {
+        "state": "OPEN"
+      }
+    },
+    {
+      "type": "issue",
+      "repo": "Rackula",
+      "repoUrl": "https://github.com/RackulaLives/Rackula",
+      "title": "fix: OIDC callback fails with 503 when session cookies exceed the nginx header buffer",
+      "url": "https://github.com/RackulaLives/Rackula/issues/3737",
+      "date": "2026-12-25T00:49:03Z",
+      "meta": {
+        "state": "CLOSED"
+      }
+    },
     {
       "type": "issue",
       "repo": "Rackula",
@@ -2167,17 +2205,6 @@
       "type": "issue",
       "repo": "Rackula",
       "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "feat: multi-select devices with Ctrl/Cmd+click, move and delete as a unit",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3735",
-      "date": "2026-12-21T06:06:09Z",
-      "meta": {
-        "state": "OPEN"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
       "title": "fix: built-in blade servers don't fit the built-in blade chassis",
       "url": "https://github.com/RackulaLives/Rackula/issues/3742",
       "date": "2026-12-21T05:52:10Z",
@@ -2192,17 +2219,6 @@
       "title": "feat: define slots in the custom device form for custom chassis and containers",
       "url": "https://github.com/RackulaLives/Rackula/issues/3739",
       "date": "2026-12-21T05:45:00Z",
-      "meta": {
-        "state": "OPEN"
-      }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "fix: OIDC callback fails with 503 when session cookies exceed the nginx header buffer",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3737",
-      "date": "2026-12-21T05:43:16Z",
       "meta": {
         "state": "OPEN"
       }
@@ -2250,35 +2266,16 @@
       "meta": {
         "state": "CLOSED"
       }
-    },
-    {
-      "type": "issue",
-      "repo": "Rackula",
-      "repoUrl": "https://github.com/RackulaLives/Rackula",
-      "title": "Make server-mode image assets durable across save, restore and export",
-      "url": "https://github.com/RackulaLives/Rackula/issues/3730",
-      "date": "2026-12-19T20:48:06Z",
-      "meta": {
-        "state": "OPEN"
-      }
     }
   ],
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 48,
-    "contributionsThisMonth": 270,
+    "contributionsThisWeek": 50,
+    "contributionsThisMonth": 263,
     "repositoriesThisWeek": 2
   },
   "repositories": [
-    {
-      "name": "zed-hujson",
-      "description": "HuJSON language grammar for Zed",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 3,
-      "url": "https://github.com/ggfevans/zed-hujson"
-    },
     {
       "name": "tree-sitter-hujson",
       "description": "A tree-sitter grammar for HuJSON (Human JSON)",
@@ -2294,6 +2291,14 @@
       "languageColor": "#ff5a03",
       "stars": 0,
       "url": "https://github.com/ggfevans/gvns.ca"
+    },
+    {
+      "name": "zed-hujson",
+      "description": "HuJSON language grammar for Zed",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 3,
+      "url": "https://github.com/ggfevans/zed-hujson"
     },
     {
       "name": "moonlander-layout",
