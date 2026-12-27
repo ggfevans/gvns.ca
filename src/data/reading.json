@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:21:15Z",
+  "lastUpdated": "2026-12-27T09:45:45Z",
   "currentlyReading": [
     {
       "title": "Dark Matter",
@@ -19,6 +19,12 @@
     }
   ],
   "wantToRead": [
+    {
+      "title": "Lights Out: A Cyberattack, A Nation Unprepared, Surviving the Aftermath",
+      "author": "Ted Koppel",
+      "coverUrl": "https://assets.hardcover.app/external_data/24105581/9b6ea947ce1fd4fc4144df0032f8658615707aa8.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/lights-out-a-cyberattack-a-nation-unprepared-surviving-the-aftermath"
+    },
     {
       "title": "Alan Wake",
       "author": "Rick Burroughs",
@@ -282,12 +288,6 @@
       "author": "Jean Baudrillard",
       "coverUrl": "https://assets.hardcover.app/external_data/59898529/0f1e7a4a7ffb0bf196b38febf5151dab9ea12a47.jpeg",
       "hardcoverUrl": "https://hardcover.app/books/simulacra-and-simulation"
-    },
-    {
-      "title": "The Way Forward",
-      "author": "Yung Pueblo",
-      "coverUrl": "https://assets.hardcover.app/edition/31259457/9889d360000151c2bbcd3fb500b68ebf85c12602.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/the-way-forward-2023"
     }
   ]
 }

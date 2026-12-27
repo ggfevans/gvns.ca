@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:21:00.626Z",
+  "lastUpdated": "2026-12-27T09:45:42.242Z",
   "contributions": {
     "total": 9627,
     "commits": 3057,
@@ -10,45 +10,6 @@
   },
   "calendar": {
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-21",
-            "count": 28,
-            "level": 1
-          },
-          {
-            "date": "2025-12-22",
-            "count": 60,
-            "level": 2
-          },
-          {
-            "date": "2025-12-23",
-            "count": 28,
-            "level": 1
-          },
-          {
-            "date": "2025-12-24",
-            "count": 33,
-            "level": 1
-          },
-          {
-            "date": "2025-12-25",
-            "count": 184,
-            "level": 4
-          },
-          {
-            "date": "2025-12-26",
-            "count": 8,
-            "level": 1
-          },
-          {
-            "date": "2025-12-27",
-            "count": 38,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2076,13 +2037,22 @@
             "level": 1
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-27",
+            "count": 0,
+            "level": 0
+          }
+        ]
       }
     ]
   },
   "streak": {
     "current": 10,
     "longest": 92,
-    "today": true
+    "today": false
   },
   "recentActivity": [
     {
@@ -2166,8 +2136,8 @@
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 54,
-    "contributionsThisMonth": 261,
+    "contributionsThisWeek": 48,
+    "contributionsThisMonth": 243,
     "repositoriesThisWeek": 1
   },
   "repositories": [
