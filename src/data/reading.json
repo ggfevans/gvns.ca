@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T09:45:45Z",
+  "lastUpdated": "2026-12-28T10:46:39Z",
   "currentlyReading": [
     {
       "title": "Dark Matter",
@@ -19,6 +19,12 @@
     }
   ],
   "wantToRead": [
+    {
+      "title": "Recursion",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/external_data/31968027/91983cb00d2a53d0c88cf8b9eacf2d7714428465.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/recursion"
+    },
     {
       "title": "Lights Out: A Cyberattack, A Nation Unprepared, Surviving the Aftermath",
       "author": "Ted Koppel",
@@ -282,12 +288,6 @@
       "author": "Julian Jaynes",
       "coverUrl": "https://assets.hardcover.app/edition/13352429/4616576-L.jpg",
       "hardcoverUrl": "https://hardcover.app/books/the-origin-of-consciousness-in-the-breakdown-of-the-bicameral-mind"
-    },
-    {
-      "title": "Simulacra and Simulation",
-      "author": "Jean Baudrillard",
-      "coverUrl": "https://assets.hardcover.app/external_data/59898529/0f1e7a4a7ffb0bf196b38febf5151dab9ea12a47.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/simulacra-and-simulation"
     }
   ]
 }
