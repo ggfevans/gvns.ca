@@ -1,14 +1,31 @@
 {
-  "lastUpdated": "2026-12-28T10:46:39Z",
-  "currentlyReading": [
+  "lastUpdated": "2026-12-29T10:22:30Z",
+  "currentlyReading": [],
+  "finished": [
+    {
+      "title": "A Storm of Swords, Part 1: Steel and Snow",
+      "author": "George R.R. Martin",
+      "coverUrl": "https://assets.hardcover.app/edition/30425568/9bb391a3-1c43-485b-a169-6f96b33917c2.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/a-storm-of-swords-part-1",
+      "rating": null,
+      "dateFinished": "2026-12-29T07:58:46.250542+00:00"
+    },
+    {
+      "title": "Silent Nightmares: Haunting Stories to Be Told on the Longest Night of the Year",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/edition/33064408/af0ee511-1b29-4e3d-ad6f-022e82078a44.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/silent-nightmares",
+      "rating": null,
+      "dateFinished": "2026-12-28T23:08:55.591125+00:00"
+    },
     {
       "title": "Dark Matter",
       "author": "Blake Crouch",
       "coverUrl": "https://assets.hardcover.app/external_data/4970764/0d3bd623890bedafe391a1c5b2752f5275970508.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/dark-matter"
-    }
-  ],
-  "finished": [
+      "hardcoverUrl": "https://hardcover.app/books/dark-matter",
+      "rating": 5.0,
+      "dateFinished": "2026-12-28T23:02:56.437927+00:00"
+    },
     {
       "title": "Twilight",
       "author": "Christie Golden",
@@ -19,6 +36,102 @@
     }
   ],
   "wantToRead": [
+    {
+      "title": "Exoplanet",
+      "author": "Benjamin Percy",
+      "coverUrl": "https://assets.hardcover.app/edition/33198143/4a969b64371bca1bde24a1bef11180b83e64085f.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/exoplanet"
+    },
+    {
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "coverUrl": "https://assets.hardcover.app/books/379085/9274740-L.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/the-girl-with-the-dragon-tattoo"
+    },
+    {
+      "title": "The Darkling Child",
+      "author": "Terry Brooks",
+      "coverUrl": "https://assets.hardcover.app/edition/30445742/124f4a01916dc02819b7ee53615a7b4c8074f460.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/the-darkling-child"
+    },
+    {
+      "title": "Jurassic Park",
+      "author": "Michael Crichton",
+      "coverUrl": "https://assets.hardcover.app/editions/30401767/7336843016391221-81rBVCDfrgL._AC_UF1000,1000_QL80_.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/jurassic-park"
+    },
+    {
+      "title": "The Stand",
+      "author": "Stephen King",
+      "coverUrl": "https://assets.hardcover.app/edition/21840079/da029af124d14c28d6ade5a3b69bfcf8d4a17472.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/the-stand"
+    },
+    {
+      "title": "Summer Frost",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/editions/31712397/8987401731135107.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/summer-frost-2019"
+    },
+    {
+      "title": "The Last Town",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/edition/13434364/54457c3c3120cf5414736a9cf5ea0703e7ef695f.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/the-last-town-2014"
+    },
+    {
+      "title": "Wayward",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/editions/4327569/9896909177226764.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/wayward-salaisuus-2013"
+    },
+    {
+      "title": "Pines",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/external_data/33721590/15ab710963284ef73162b8bb16ef707e2c20d522.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/pines"
+    },
+    {
+      "title": "Upgrade",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/edition/30420227/a57b502b-8af5-418c-9aa2-20b540546cf3.png",
+      "hardcoverUrl": "https://hardcover.app/books/upgrade"
+    },
+    {
+      "title": "Stirred",
+      "author": "Blake Crouch",
+      "coverUrl": "https://assets.hardcover.app/edition/31892295/28696711eaa29b813320bc2010e475ebfbb02ab2.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/stirred-2011"
+    },
+    {
+      "title": "Consider This",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/external_data/60218039/32acedebd2b21a002f12526d74610c35ca8a6754.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/consider-this"
+    },
+    {
+      "title": "The Invention of Sound",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/edition/8355356/10362867-L.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/the-invention-of-sound"
+    },
+    {
+      "title": "Shock Induction",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/external_data/1938310/0689d9f04e51c48114a13b6462c803e6f7bee980.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/shock-induction"
+    },
+    {
+      "title": "Long Division: Stories of Social Decay, Societal Collapse, and Bad Manners",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/editions/31897811/3337749485065589.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/long-division-stories-of-social-decay-societal-collapse-and-bad-manners"
+    },
+    {
+      "title": "Galleria",
+      "author": "Chuck Palahniuk",
+      "coverUrl": "https://assets.hardcover.app/edition/33276058/3bb33121-5286-4276-bdda-c408b8c35e66.jpg",
+      "hardcoverUrl": "https://hardcover.app/books/galleria"
+    },
     {
       "title": "Recursion",
       "author": "Blake Crouch",
@@ -180,114 +293,6 @@
       "author": "Adrian Tchaikovsky",
       "coverUrl": "https://assets.hardcover.app/edition/31094415/2127458c01e65aa244a45258f644275eee234064.jpeg",
       "hardcoverUrl": "https://hardcover.app/books/service-model"
-    },
-    {
-      "title": "Hum",
-      "author": "Helen Phillips",
-      "coverUrl": "https://assets.hardcover.app/external_data/61257804/e2613231bd8f144c8894332dec4d666e73ed1101.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/hum-2024"
-    },
-    {
-      "title": "Automatic Noodle",
-      "author": "Annalee Newitz",
-      "coverUrl": "https://assets.hardcover.app/edition/31670039/ced78671-3ed9-4ab6-b191-4bd8d3f66356.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/automatic-noodle"
-    },
-    {
-      "title": "Livesuit",
-      "author": "James S. A. Corey",
-      "coverUrl": "https://assets.hardcover.app/external_data/61555450/bc67451b4e0b98e2f93927d22d7a9235dd237f8a.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/livesuit"
-    },
-    {
-      "title": "Apostles of Mercy",
-      "author": "Lindsay Ellis",
-      "coverUrl": "https://assets.hardcover.app/external_data/60185102/07ce4c35a4cdb7f98dda2f0e68d4d71cfd6276d5.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/apostles-of-mercy"
-    },
-    {
-      "title": "The End of Everything",
-      "author": "M. John Harrison",
-      "coverUrl": "https://assets.hardcover.app/edition/32819509/214987fb-a73b-4ccd-be56-737b8b6657fe.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/the-end-of-everything-2026"
-    },
-    {
-      "title": "The Unhoneymooners",
-      "author": "Christina Lauren",
-      "coverUrl": "https://assets.hardcover.app/external_data/42423760/e6d3cc3589e1444cc8c3b30077da131331de7db0.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/the-unhoneymooners"
-    },
-    {
-      "title": "Take Me to Your Leader: Perspectives on Your First Alien Encounter",
-      "author": "Neil deGrasse Tyson",
-      "coverUrl": "https://assets.hardcover.app/edition/32910430/f6a64d97181463f5cf00ff85d27c80d15a70fba9.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/take-me-to-your-leader-perspectives-on-your-first-alien-encounter"
-    },
-    {
-      "title": "Industrial Society and Its Future: The Unabomber Manifesto",
-      "author": "Theodore J. Kaczynski",
-      "coverUrl": "https://assets.hardcover.app/external_data/4573473/afcdf615e0ac18a03aa8455a0a7c9c28d425d0ea.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/industrial-society-and-its-future"
-    },
-    {
-      "title": "Highest Duty: My Search for What Really Matters",
-      "author": "Chesley B. Sullenberger",
-      "coverUrl": null,
-      "hardcoverUrl": "https://hardcover.app/books/highest-duty-my-search-for-what-really-matters"
-    },
-    {
-      "title": "The Conquest of Bread",
-      "author": "Peter Kropotkin",
-      "coverUrl": "https://assets.hardcover.app/external_data/402892/7a1b089f9c5404b06846c3cfe6730437b5597d53.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/the-conquest-of-bread"
-    },
-    {
-      "title": "Man and His Symbols",
-      "author": "Joseph L. Henderson",
-      "coverUrl": "https://assets.hardcover.app/edition/23883901/d8a3bef389f585dfc496b055098aea3c4c04ed4b.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/man-and-his-symbols"
-    },
-    {
-      "title": "Against Method",
-      "author": "Paul Karl Feyerabend",
-      "coverUrl": "https://assets.hardcover.app/edition/2543189/3b467eab95343c176e90c429eb963e0ad4fedf67.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/against-method"
-    },
-    {
-      "title": "The Principia",
-      "author": "Isaac Newton",
-      "coverUrl": "https://assets.hardcover.app/edition/30462233/3d36f8be3ebd2cf632c109ab01fc93d4b3c0b419.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/the-principia"
-    },
-    {
-      "title": "LSD: My Problem Child",
-      "author": "Albert Hofmann",
-      "coverUrl": "https://assets.hardcover.app/edition/32779183/978d1b01-f20c-4ed8-87f8-ca823899b9b7.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/lsd-my-problem-child"
-    },
-    {
-      "title": "Homo Ludens: A Study of the Play-Element in Culture",
-      "author": "Johan Huizinga",
-      "coverUrl": "https://assets.hardcover.app/external_data/2696202/c1524bea0764e1f9ac571733bd036a40ee24150e.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/homo-ludens"
-    },
-    {
-      "title": "What Does It All Mean?",
-      "author": "Thomas Nagel",
-      "coverUrl": "https://assets.hardcover.app/external_data/61602104/cc53084364f8c1125d410d5b418d291247dd80ec.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/what-does-it-all-mean-1987"
-    },
-    {
-      "title": "Naming and Necessity",
-      "author": "Saul A. Kripke",
-      "coverUrl": "https://assets.hardcover.app/edition/15295246/395423-L.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/naming-and-necessity"
-    },
-    {
-      "title": "The Origin of Consciousness in the Breakdown of the Bicameral Mind",
-      "author": "Julian Jaynes",
-      "coverUrl": "https://assets.hardcover.app/edition/13352429/4616576-L.jpg",
-      "hardcoverUrl": "https://hardcover.app/books/the-origin-of-consciousness-in-the-breakdown-of-the-bicameral-mind"
     }
   ]
 }
