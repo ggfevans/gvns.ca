@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-12-30T10:14:18Z",
-  "currentlyReading": [],
+  "lastUpdated": "2026-12-31T10:06:28Z",
+  "currentlyReading": [
+    {
+      "title": "Mistborn: The Final Empire",
+      "author": "Brandon Sanderson",
+      "coverUrl": "https://assets.hardcover.app/edition/5195452/8c6af4492dd7ef9eed7c1e40abefc79f23df2d2f.jpeg",
+      "hardcoverUrl": "https://hardcover.app/books/mistborn"
+    }
+  ],
   "finished": [
     {
       "title": "A Storm of Swords, Part 1: Steel and Snow",
@@ -237,7 +244,7 @@
     {
       "title": "Several People Are Typing",
       "author": "Calvin Kasulke",
-      "coverUrl": "https://assets.hardcover.app/edition/13689166/10913150-L.jpg",
+      "coverUrl": "https://assets.hardcover.app/external_data/5087192/64a5731b06c2f15567c1074f69a3205486da2455.jpeg",
       "hardcoverUrl": "https://hardcover.app/books/several-people-are-typing"
     },
     {
@@ -287,12 +294,6 @@
       "author": "James S. A. Corey",
       "coverUrl": "https://assets.hardcover.app/external_data/61041163/e2f336f4b6d7f7ca1915e5530d16d259aa596b4e.jpeg",
       "hardcoverUrl": "https://hardcover.app/books/memorys-legion"
-    },
-    {
-      "title": "Service Model",
-      "author": "Adrian Tchaikovsky",
-      "coverUrl": "https://assets.hardcover.app/edition/31094415/2127458c01e65aa244a45258f644275eee234064.jpeg",
-      "hardcoverUrl": "https://hardcover.app/books/service-model"
     }
   ]
 }
