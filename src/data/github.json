@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T10:06:24.473Z",
+  "lastUpdated": "2027-01-01T10:37:48.147Z",
   "contributions": {
-    "total": 9270,
+    "total": 9275,
     "commits": 2934,
     "pullRequests": 1866,
     "pullRequestReviews": 14,
     "issues": 1937,
-    "restricted": 2451
+    "restricted": 2456
   },
   "calendar": {
     "weeks": [
@@ -2062,7 +2062,12 @@
           },
           {
             "date": "2026-12-31",
-            "count": 2,
+            "count": 4,
+            "level": 1
+          },
+          {
+            "date": "2027-01-01",
+            "count": 3,
             "level": 1
           }
         ]
@@ -2070,7 +2075,7 @@
     ]
   },
   "streak": {
-    "current": 4,
+    "current": 5,
     "longest": 92,
     "today": true
   },
@@ -2156,11 +2161,19 @@
   "stats": {
     "commitsThisWeek": 0,
     "commitsThisMonth": 0,
-    "contributionsThisWeek": 33,
-    "contributionsThisMonth": 232,
+    "contributionsThisWeek": 35,
+    "contributionsThisMonth": 215,
     "repositoriesThisWeek": 1
   },
   "repositories": [
+    {
+      "name": "gh-mint",
+      "description": "A gh CLI extension that creates GitHub repos with consistent defaults from named profiles",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 0,
+      "url": "https://github.com/ggfevans/gh-mint"
+    },
     {
       "name": "gvns.ca",
       "description": "",
@@ -2248,14 +2261,6 @@
       "languageColor": "#89e051",
       "stars": 0,
       "url": "https://github.com/ggfevans/homebrew-launchd-updater"
-    },
-    {
-      "name": "insta-unfollow",
-      "description": "",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "url": "https://github.com/ggfevans/insta-unfollow"
     }
   ]
 }
